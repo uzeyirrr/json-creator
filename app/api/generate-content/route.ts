@@ -44,6 +44,14 @@ Create content in the following JSON format:
     {
       "question": "Third frequently asked question",
       "answer": "Answer to the third question"
+    },
+    {
+      "question": "Fourth frequently asked question",
+      "answer": "Answer to the fourth question"
+    },
+    {
+      "question": "Fifth frequently asked question",
+      "answer": "Answer to the fifth question"
     }
   ]
 }
