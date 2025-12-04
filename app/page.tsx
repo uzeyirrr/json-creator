@@ -10,6 +10,7 @@ interface FAQ {
 export default function Home() {
   const [darkMode, setDarkMode] = useState(false);
   const [keyword, setKeyword] = useState('');
+  const [siteTitle, setSiteTitle] = useState('');
   const [heroTitle, setHeroTitle] = useState('');
   const [dentalImplantsTitle, setDentalImplantsTitle] = useState('');
   const [dentalImplantsText, setDentalImplantsText] = useState('');
@@ -59,6 +60,7 @@ export default function Home() {
     const jsonData = {
       keyword: keyword,
       slug: keyword.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, ''),
+      siteTitle: siteTitle,
       hero: {
         title: heroTitle
       },
@@ -109,6 +111,19 @@ export default function Home() {
               onChange={(e) => setKeyword(e.target.value)}
               className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400"
               placeholder="Örn: dental-implants-istanbul"
+            />
+          </div>
+
+          <div>
+            <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+              Site Title
+            </label>
+            <input
+              type="text"
+              value={siteTitle}
+              onChange={(e) => setSiteTitle(e.target.value)}
+              className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400"
+              placeholder="Site başlığı"
             />
           </div>
 
