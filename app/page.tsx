@@ -18,6 +18,7 @@ export default function Home() {
   const [beforeAfterTitle, setBeforeAfterTitle] = useState('');
   const [beforeAfterDescription, setBeforeAfterDescription] = useState('');
   const [faqs, setFaqs] = useState<FAQ[]>([{ question: '', answer: '' }]);
+  const [isGenerating, setIsGenerating] = useState(false);
 
   useEffect(() => {
     const isDark = localStorage.getItem('darkMode') === 'true';
@@ -50,6 +51,50 @@ export default function Home() {
     const updated = [...faqs];
     updated[index][field] = value;
     setFaqs(updated);
+  };
+
+  const generateWithAI = async () => {
+    if (!keyword.trim()) {
+      alert('Lütfen önce keyword giriniz');
+      return;
+    }
+
+    setIsGenerating(true);
+    try {
+      const response = await fetch('/api/generate-content', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ keyword }),
+      });
+
+      if (!response.ok) {
+        const errorData = await response.json();
+        alert(`Hata: ${errorData.error || 'İçerik oluşturulamadı'}`);
+        setIsGenerating(false);
+        return;
+      }
+
+      const data = await response.json();
+
+      // Form alanlarını doldur
+      if (data.siteTitle) setSiteTitle(data.siteTitle);
+      if (data.heroTitle) setHeroTitle(data.heroTitle);
+      if (data.heroDescription) setHeroDescription(data.heroDescription);
+      if (data.dentalImplantsTitle) setDentalImplantsTitle(data.dentalImplantsTitle);
+      if (data.dentalImplantsText) setDentalImplantsText(data.dentalImplantsText);
+      if (data.beforeAfterTitle) setBeforeAfterTitle(data.beforeAfterTitle);
+      if (data.beforeAfterDescription) setBeforeAfterDescription(data.beforeAfterDescription);
+      if (data.faqs && Array.isArray(data.faqs) && data.faqs.length > 0) {
+        setFaqs(data.faqs);
+      }
+    } catch (error) {
+      console.error('AI içerik oluşturma hatası:', error);
+      alert('İçerik oluşturulurken bir hata oluştu');
+    } finally {
+      setIsGenerating(false);
+    }
   };
 
   const generateJSON = () => {
@@ -107,13 +152,22 @@ export default function Home() {
             <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
               Keyword (Slug)
             </label>
-            <input
-              type="text"
-              value={keyword}
-              onChange={(e) => setKeyword(e.target.value)}
-              className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400"
-              placeholder="Örn: dental-implants-istanbul"
-            />
+            <div className="flex gap-2">
+              <input
+                type="text"
+                value={keyword}
+                onChange={(e) => setKeyword(e.target.value)}
+                className="flex-1 px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400"
+                placeholder="Örn: dental-implants-istanbul"
+              />
+              <button
+                onClick={generateWithAI}
+                disabled={isGenerating || !keyword.trim()}
+                className="px-6 py-2 bg-green-600 text-white font-medium rounded-md hover:bg-green-700 transition-colors focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2 disabled:bg-gray-400 disabled:cursor-not-allowed"
+              >
+                {isGenerating ? 'Oluşturuluyor...' : 'AI ile Doldur'}
+              </button>
+            </div>
           </div>
 
           <div>

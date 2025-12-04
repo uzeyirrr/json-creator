@@ -1,8 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Bu proje, diş hastanesi için JSON içerik oluşturucu bir uygulamadır. Keyword'e göre AI ile otomatik içerik üretir.
 
-## Getting Started
+## Kurulum
 
-First, run the development server:
+1. Projeyi klonlayın veya indirin
+2. Bağımlılıkları yükleyin:
+```bash
+npm install
+```
+
+3. `.env.local` dosyası oluşturun ve OpenAI API key'inizi ekleyin:
+```
+OPENAI_API_KEY=your_openai_api_key_here
+```
+
+## Kullanım
+
+Geliştirme sunucusunu başlatın:
 
 ```bash
 npm run dev
@@ -14,11 +27,23 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Tarayıcınızda [http://localhost:3000](http://localhost:3000) adresini açın.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Özellikler
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Keyword'e göre AI ile otomatik içerik oluşturma
+- Site title, hero title/description, dental implants, before after ve FAQ içerikleri
+- Dark mode desteği
+- JSON dosyası olarak indirme
+- Diş hastanesi için özelleştirilmiş içerik üretimi
+
+## AI ile İçerik Oluşturma
+
+1. Keyword alanına bir keyword girin (örn: "dental-implants-istanbul")
+2. "AI ile Doldur" butonuna tıklayın
+3. AI, keyword'e göre tüm form alanlarını otomatik olarak dolduracaktır
+4. İsterseniz içerikleri düzenleyebilirsiniz
+5. "JSON Dosyası Oluştur" butonu ile JSON dosyasını indirin
 
 ## Learn More
 
