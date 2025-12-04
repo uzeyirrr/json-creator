@@ -12,6 +12,7 @@ export default function Home() {
   const [keyword, setKeyword] = useState('');
   const [siteTitle, setSiteTitle] = useState('');
   const [heroTitle, setHeroTitle] = useState('');
+  const [heroDescription, setHeroDescription] = useState('');
   const [dentalImplantsTitle, setDentalImplantsTitle] = useState('');
   const [dentalImplantsText, setDentalImplantsText] = useState('');
   const [beforeAfterTitle, setBeforeAfterTitle] = useState('');
@@ -62,7 +63,8 @@ export default function Home() {
       slug: keyword.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, ''),
       siteTitle: siteTitle,
       hero: {
-        title: heroTitle
+        title: heroTitle,
+        description: heroDescription
       },
       dentalImplants: {
         title: dentalImplantsTitle,
@@ -135,8 +137,18 @@ export default function Home() {
               type="text"
               value={heroTitle}
               onChange={(e) => setHeroTitle(e.target.value)}
-              className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400"
+              className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent mb-3 bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400"
               placeholder="Hero başlığı"
+            />
+            <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+              Hero Description
+            </label>
+            <textarea
+              value={heroDescription}
+              onChange={(e) => setHeroDescription(e.target.value)}
+              rows={4}
+              className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400"
+              placeholder="Hero açıklaması"
             />
           </div>
 
