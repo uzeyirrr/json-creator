@@ -1,0 +1,93 @@
+{
+  "sectionOrder": [
+    "smile",
+    "treatments",
+    "patient-stories",
+    "before-after",
+    "smile-with-lema",
+    "faq",
+    "testimonials",
+    "dental-implant-turkey",
+    "partners",
+    "ready-experience"
+  ],
+  "keyword": "Zirconium Tooth",
+  "slug": "zirconium-tooth",
+  "defaultLocale": "en",
+  "locales": {
+    "en": {
+      "siteTitle": "Zirconium Tooth",
+      "iframes": {
+        "consultationForm": "",
+        "whatsapp": ""
+      },
+      "hero": {
+        "title": "Zirconium Tooth",
+        "description": "Flight Tickets\nfor your visit\n\nBest Hotels\nfor your stay\n\nTreatment Plans\nfor your needs",
+        "videoSrc": "",
+        "images": []
+      },
+      "videos": {
+        "smileWithLema": [],
+        "patientStories": []
+      },
+      "images": {
+        "celebrity": {
+          "mobile": "",
+          "desktop": ""
+        },
+        "beforeAfter": []
+      },
+      "dentalImplants": {
+        "title": "Zirconium Tooth",
+        "text": "A zirconium tooth is a dental restoration made from zirconium oxide, a strong and biocompatible material known for its durability and natural appearance. At Lema Dental Clinic, zirconium crowns and veneers are crafted to perfectly match the color and shape of your natural teeth, providing a seamless and aesthetically pleasing result. Zirconium is resistant to staining, ensuring that your smile remains bright and beautiful for years. This advanced material also offers excellent strength, making it ideal for both front and back teeth."
+      },
+      "beforeAfter": {
+        "title": "ZIRCONIUM TOOTH BEFORE & AFTER",
+        "description": "See how zirconium restorations can enhance your smile and improve your dental health."
+      },
+      "sections": {
+        "smileWithLema": {
+          "title": ""
+        },
+        "treatments": {
+          "title": ""
+        },
+        "patientStories": {
+          "title": "",
+          "subtitle": ""
+        },
+        "readyExperience": {
+          "title": "",
+          "subtitle": "",
+          "yesButton": "",
+          "noButton": "",
+          "confirmTitle": "",
+          "confirmMessage": ""
+        }
+      },
+      "faq": [
+        {
+          "question": "What is a zirconium tooth?",
+          "answer": "A zirconium tooth is a dental crown made from zirconium oxide, known for its strength and natural appearance. At Lema Dental Clinic, we provide zirconium crowns to help patients achieve a flawless and durable smile."
+        },
+        {
+          "question": "Are zirconium teeth better than regular dental crowns?",
+          "answer": "Yes, zirconium teeth are stronger and more aesthetic than regular crowns. Lema Dental Clinic uses zirconium crowns for superior durability and a more natural look."
+        },
+        {
+          "question": "Are zirconium teeth safe for my gums?",
+          "answer": "Yes, zirconium teeth are biocompatible and gentle on the gums. Lema Dental Clinic ensures that zirconium crowns are properly fitted to provide both comfort and safety for your oral health."
+        },
+        {
+          "question": "How long do zirconium teeth last?",
+          "answer": "Zirconium teeth can last 10-15 years with proper care. At Lema Dental Clinic, we use premium zirconium materials to ensure the longevity and durability of your crowns."
+        },
+        {
+          "question": "Do zirconium teeth look natural?",
+          "answer": "Yes, zirconium teeth look incredibly natural and blend well with your natural teeth. Lema Dental Clinic ensures a perfect fit and color match, giving you a confident, beautiful smile."
+        }
+      ]
+    }
+  }
+}

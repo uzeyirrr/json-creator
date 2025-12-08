@@ -23,7 +23,7 @@ export async function POST(request: NextRequest) {
 
 Keyword: ${keyword}
 
-Create content in the following JSON format:
+Create content in the following JSON format (only the content fields, not the full structure):
 {
   "siteTitle": "Site title (based on keyword)",
   "heroTitle": "Hero section title (attractive and relevant to keyword)",

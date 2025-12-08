@@ -1,0 +1,239 @@
+{
+  "sectionOrder": [
+    "smile",
+    "smile-with-lema",
+    "dental-implant-turkey",
+    "treatments",
+    "patient-stories",
+    "before-after",
+    "faq",
+    "testimonials",
+    "partners",
+    "ready-experience"
+  ],
+  "keyword": "Dental Implant Turkey",
+  "slug": "dental-implant-turkey",
+  "defaultLocale": "en",
+  "locales": {
+    "en": {
+      "siteTitle": "Dental Implant Turkey",
+      "iframes": {
+        "consultationForm": "https://forms.zohopublic.eu/bioflex/form/LPENFORM/formperma/AVnAvhLPre75YynIMqy83gleyTfaZTiDW7QyJ_GXWPM",
+        "whatsapp": "https://forms.zohopublic.eu/bioflex/form/ENLPWhatsapp/formperma/VcaXOL8-ZIbk2diI2qauO1QrLdkktSRsJVTK66LgMVo"
+      },
+      "hero": {
+        "title": "Dental Implant Turkey",
+        "description": "Top Quality Care\n\nPatient Satisfaction Excellence\n\nGuaranteed Natural Results",
+        "videoSrc": "https://adv.lemaclinic.com/wp-content/uploads/2025/12/Jason-Derulo-reklam.mp4",
+        "images": [
+          "https://adv.lemaclinic.com/wp-content/uploads/2025/11/intro-6.webp",
+          "https://adv.lemaclinic.com/wp-content/uploads/2025/11/intro-5-scaled.webp",
+          "https://adv.lemaclinic.com/wp-content/uploads/2025/11/intro-4.webp",
+          "https://adv.lemaclinic.com/wp-content/uploads/2025/11/intro-3.webp",
+          "https://adv.lemaclinic.com/wp-content/uploads/2025/11/intro-1-scaled.webp",
+          "https://adv.lemaclinic.com/wp-content/uploads/2025/11/intro-2.webp",
+          "https://adv.lemaclinic.com/wp-content/uploads/2025/11/intro-8.webp"
+        ]
+      },
+      "videos": {
+        "smileWithLema": [
+          "https://adv.lemaclinic.com/wp-content/uploads/2025/11/jason-derulo-splash-1.mp4",
+          "https://adv.lemaclinic.com/wp-content/uploads/2025/12/u%CC%88nlu%CC%88ler-story.mp4"
+        ],
+        "patientStories": [
+          {
+            "src": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/A_smile_changes_the_whole_day_As_our_patient_said_with_her_new_smile_-_And_I_will_smile_all_day_long.webm",
+            "alt": "Patient Experience 1",
+            "poster": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/landing-celebs-lema-1-2-scaled.webp"
+          },
+          {
+            "src": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/Flawless_Smile_Creation.webm",
+            "alt": "Patient Experience 2",
+            "poster": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/landing-video-2-1.webp"
+          },
+          {
+            "src": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/The_amazing_transformation_of_our_British_patient.webm",
+            "alt": "Patient Experience 3",
+            "poster": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/landing-video-3-1.webp"
+          },
+          {
+            "src": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/From_the_UK_to_Lema_Dental_-_A_Smile_Journey_-_Transforming_to_a_Hollywood_Smile_in_Istanbul.webm",
+            "alt": "Patient Experience 4",
+            "poster": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/landing-video-4-scaled-1.webp"
+          },
+          {
+            "src": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/You_Don_t_Need_To_Hide_Your_Smile_With_Lema_Dental_Clinic.webm",
+            "alt": "Patient Experience 5",
+            "poster": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/landing-video-5-scaled-1.webp"
+          },
+          {
+            "src": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/Aesthetic_Smile_Design_in_Istanbul_-_A_London_Patient_s_Journey_to_a_Hollywood_Smile_HollywoodSmile.webm",
+            "alt": "Patient Experience 6",
+            "poster": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/landing-video-6-scaled-1.webp"
+          }
+        ]
+      },
+      "images": {
+        "celebrity": {
+          "mobile": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/landing-celebs-lema-1.webp",
+          "desktop": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/Celebrity-FB-1024x576.webp"
+        },
+        "beforeAfter": [
+          {
+            "before": "/beforeafter/before 1.webp",
+            "after": "/beforeafter/after 1.webp",
+            "beforeAlt": "Patient 1 - Before",
+            "afterAlt": "Patient 1 - After"
+          },
+          {
+            "before": "/beforeafter/before 2.webp",
+            "after": "/beforeafter/after 2.webp",
+            "beforeAlt": "Patient 2 - Before",
+            "afterAlt": "Patient 2 - After"
+          },
+          {
+            "before": "/beforeafter/before 3.webp",
+            "after": "/beforeafter/after 3.webp",
+            "beforeAlt": "Patient 3 - Before",
+            "afterAlt": "Patient 3 - After"
+          },
+          {
+            "before": "/beforeafter/before 4.webp",
+            "after": "/beforeafter/after 4.webp",
+            "beforeAlt": "Patient 4 - Before",
+            "afterAlt": "Patient 4 - After"
+          }
+        ]
+      },
+      "dentalImplants": {
+        "title": "Dental Implant Turkey",
+        "text": "Dental implants in Turkey are an excellent choice for restoring your smile. At Lema Dental Clinic, we provide top-quality dental implants with the expertise of our doctors and advanced equipment. Our team is dedicated to providing personalized care to each patient and delivering exceptional results. Your comfort and satisfaction are our top priorities, and we will be with you every step of the way during your dental implant journey in Turkey."
+      },
+      "beforeAfter": {
+        "title": "DENTAL IMPLANT BEFORE & AFTER",
+        "description": "See how dental implant restorations can enhance your smile and improve your dental health."
+      },
+      "sections": {
+        "smileWithLema": {
+          "title": "Smile with <span class=\"text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-yellow-500 to-amber-600\">Lema</span>"
+        },
+        "treatments": {
+          "title": "OUR TREATMENT PLANS"
+        },
+        "patientStories": {
+          "title": "Patient <span class=\"text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-yellow-500 to-amber-600\">Experiences</span>",
+          "subtitle": "Real stories from our satisfied patients. Watch their transformation journeys and hear their success stories."
+        },
+        "readyExperience": {
+          "title": "Are You Ready to Experience",
+          "subtitle": "LEMA",
+          "yesButton": "Yes",
+          "noButton": "No",
+          "confirmTitle": "Are you sure?",
+          "confirmMessage": "Do you want to leave this page?"
+        }
+      },
+      "faq": [
+        {
+          "question": "How many dental implants do I need?",
+          "answer": "The number of implants required will mainly depend on two things, mainly: the patient's budget and the state of his or her mouth. You will need a medical consultation to receive a clear answer to this question. Fortunately, we provide this service for free."
+        }
+      ]
+    },
+    "tr": {
+      "siteTitle": "Türkiye'de Diş İmplantı",
+      "iframes": {
+        "consultationForm": "https://forms.zohopublic.eu/bioflex/form/TRLPENFORM/formperma/...",
+        "whatsapp": "https://forms.zohopublic.eu/bioflex/form/TRLPWhatsapp/formperma/..."
+      },
+      "hero": {
+        "title": "Türkiye'de Diş İmplantı",
+        "description": "Üstün Kalite Bakım\n\nHasta Memnuniyeti Mükemmelliği\n\nGarantili Doğal Sonuçlar",
+        "videoSrc": "https://adv.lemaclinic.com/wp-content/uploads/2025/12/Jason-Derulo-reklam-tr.mp4",
+        "images": [
+          "https://adv.lemaclinic.com/wp-content/uploads/2025/11/intro-6-tr.webp"
+        ]
+      },
+      "videos": {
+        "smileWithLema": [
+          "https://adv.lemaclinic.com/wp-content/uploads/2025/11/jason-derulo-splash-1-tr.mp4",
+          "https://adv.lemaclinic.com/wp-content/uploads/2025/12/u%CC%88nlu%CC%88ler-story-tr.mp4"
+        ],
+        "patientStories": [
+          {
+            "src": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/story1-tr.webm",
+            "alt": "Hasta Deneyimi 1",
+            "poster": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/poster1-tr.webp"
+          }
+        ]
+      },
+      "images": {
+        "celebrity": {
+          "mobile": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/landing-celebs-lema-1-tr.webp",
+          "desktop": "https://adv.lemaclinic.com/wp-content/uploads/2025/11/Celebrity-FB-1024x576-tr.webp"
+        },
+        "beforeAfter": [
+          {
+            "before": "/beforeafter/before 1.webp",
+            "after": "/beforeafter/after 1.webp",
+            "beforeAlt": "Hasta 1 - Önce",
+            "afterAlt": "Hasta 1 - Sonra"
+          }
+        ]
+      },
+      "dentalImplants": {
+        "title": "Türkiye'de Diş İmplantı",
+        "text": "Türkiye'de diş implantları, gülüşünüzü restore etmek için mükemmel bir seçenektir..."
+      },
+      "beforeAfter": {
+        "title": "DİŞ İMPLANTI ÖNCE VE SONRA",
+        "description": "Diş implantı restorasyonlarının gülüşünüzü nasıl geliştirebileceğini görün..."
+      },
+      "sections": {
+        "smileWithLema": {
+          "title": "<span class=\"text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-yellow-500 to-amber-600\">Lema</span> ile Gülümse"
+        },
+        "treatments": {
+          "title": "TEDAVİ PLANLARIMIZ"
+        },
+        "patientStories": {
+          "title": "Hasta <span class=\"text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-yellow-500 to-amber-600\">Deneyimleri</span>",
+          "subtitle": "Memnun hastalarımızdan gerçek hikayeler..."
+        },
+        "readyExperience": {
+          "title": "Deneyimlemeye Hazır mısınız",
+          "subtitle": "LEMA",
+          "yesButton": "Evet",
+          "noButton": "Hayır",
+          "confirmTitle": "Emin misiniz?",
+          "confirmMessage": "Bu sayfadan ayrılmak istiyor musunuz?"
+        }
+      },
+      "faq": [
+        {
+          "question": "Kaç diş implantına ihtiyacım var?",
+          "answer": "Gerekli implant sayısı, esas olarak iki şeye bağlıdır..."
+        }
+      ]
+    },
+    "ar": {
+      "siteTitle": "زراعة الأسنان في تركيا",
+      "iframes": {
+        "consultationForm": "https://forms.zohopublic.eu/bioflex/form/ARLPENFORM/formperma/...",
+        "whatsapp": "https://forms.zohopublic.eu/bioflex/form/ARLPWhatsapp/formperma/..."
+      },
+      "hero": {
+        "title": "زراعة الأسنان في تركيا",
+        "description": "...",
+        "videoSrc": "https://.../video-ar.mp4",
+        "images": [...]
+      },
+      "videos": {...},
+      "images": {...},
+      "dentalImplants": {...},
+      "beforeAfter": {...},
+      "sections": {...},
+      "faq": [...]
+    }
+  }
+}
